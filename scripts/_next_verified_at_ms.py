@@ -30,6 +30,7 @@ Importable API:
 """
 from __future__ import annotations
 
+import shared.session
 import argparse
 import json
 import sys
